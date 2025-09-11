@@ -2,7 +2,7 @@
 seo:
   title: Crypstocks AI — Overview
   description: Empowering the crypto ecosystem with specialized AI intelligence (Luna AI) and the MVP utility token.
-  ogImage: '/og.webp'
+  ogImage: '../../og.webp'
 ---
 
 ::u-page-hero
