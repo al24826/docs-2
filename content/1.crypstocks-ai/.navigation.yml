@@ -1,0 +1,14 @@
+title: Crypstocks AI
+icon: i-lucide-bot
+
+
+# Order entries explicitly
+navigation:
+  - /crypstocks-ai/introduction
+  - /crypstocks-ai/overview
+  - /crypstocks-ai/mvp-token
+  - /crypstocks-ai/luna-ai
+  - /crypstocks-ai/technology
+  - /crypstocks-ai/subscription
+  - /crypstocks-ai/roadmap
+  - /crypstocks-ai/team
