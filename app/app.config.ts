@@ -1,6 +1,10 @@
 export default defineAppConfig({
-  header: {
+  seo: {
     title: 'Crypstocks AI',
+    description: 'Empowering the crypto ecosystem with specialized AI intelligence (Luna AI) and the MVP utility token.',
+  },
+  header: {
+    title: 'Crypstocks AI'
   },
   socials: {
     x: 'https://x.com/CrypstocksAI',
