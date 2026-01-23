@@ -9,6 +9,5 @@ export default defineAppConfig({
   socials: {
     x: 'https://x.com/CrypstocksAI',
     telegram: 'https://t.me/crypstocks_id',
-  },
-  github: false
+  }
 })
